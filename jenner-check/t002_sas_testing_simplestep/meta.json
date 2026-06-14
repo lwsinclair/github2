@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_sas_testing_simplestep",
+  "source_file": "SAS_Testing.sas",
+  "source_blob_sha": "33e7aa00af09534d1978a665729a63794ee36a1b",
+  "source_commit": "7ad03ad5086a683591e8d420011e61a30b1186da",
+  "tier": "real_data",
+  "notes": "The 'simple step' check from SAS_Testing.sas, run unchanged: a DATA _null_ step that confirms the engine compiles and executes a DATA step (writes _null_ with 0 rows/0 columns, as expected). The file's PROC SETINIT (a license/product-inventory query) is environment-specific and not part of this bundle."
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_customer_count_sql",
+  "source_file": "Customer_Count.sql",
+  "source_blob_sha": "74602a7f4c416283ab8554a90b2411bdf18697af",
+  "source_commit": "7ad03ad5086a683591e8d420011e61a30b1186da",
+  "tier": "real_data",
+  "notes": "The repo's two count queries run through PROC SQL against a small sample 'customers' table (12 rows: customer_id, gender, region) defined inline in autoexec.sas, since the original table is external to the repo. Queries are unchanged; both counts return 12."
+}
